@@ -5,33 +5,33 @@
   },
   "weather": [
     {
-      "id": 800,
-      "main": "Clear",
-      "description": "clear sky",
-      "icon": "01d"
+      "id": 804,
+      "main": "Clouds",
+      "description": "overcast clouds",
+      "icon": "04n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 29.56,
-    "feels_like": 36.34,
-    "temp_min": 27.73,
-    "temp_max": 30.52,
-    "pressure": 1010,
-    "humidity": 80,
-    "sea_level": 1010,
-    "grnd_level": 1010
+    "temp": 31.99,
+    "feels_like": 36.46,
+    "temp_min": 30.51,
+    "temp_max": 33.29,
+    "pressure": 1009,
+    "humidity": 58,
+    "sea_level": 1009,
+    "grnd_level": 1009
   },
   "visibility": 10000,
   "wind": {
-    "speed": 0.98,
-    "deg": 209,
-    "gust": 1.42
+    "speed": 2.63,
+    "deg": 187,
+    "gust": 2.94
   },
   "clouds": {
-    "all": 5
+    "all": 96
   },
-  "dt": 1796691597,
+  "dt": 1796733521,
   "sys": {
     "type": 2,
     "id": 2112373,
@@ -43,5 +43,5 @@
   "id": 1609350,
   "name": "Bangkok",
   "cod": 200,
-  "_last_updated_utc": "2026-12-08T01:00:12.410Z"
+  "_last_updated_utc": "2026-12-08T12:38:41.439Z"
 }

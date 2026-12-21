@@ -8,30 +8,30 @@
       "id": 802,
       "main": "Clouds",
       "description": "scattered clouds",
-      "icon": "03d"
+      "icon": "03n"
     }
   ],
   "base": "stations",
   "main": {
-    "temp": 26.43,
-    "feels_like": 26.43,
-    "temp_min": 25.94,
-    "temp_max": 27.73,
-    "pressure": 1017,
-    "humidity": 56,
-    "sea_level": 1017,
-    "grnd_level": 1016
+    "temp": 28.39,
+    "feels_like": 29.44,
+    "temp_min": 27.17,
+    "temp_max": 29.4,
+    "pressure": 1012,
+    "humidity": 55,
+    "sea_level": 1012,
+    "grnd_level": 1011
   },
   "visibility": 10000,
   "wind": {
     "speed": 2.68,
-    "deg": 64,
+    "deg": 85,
     "gust": 2.68
   },
   "clouds": {
-    "all": 44
+    "all": 25
   },
-  "dt": 1797823204,
+  "dt": 1797852028,
   "sys": {
     "type": 2,
     "id": 2136590,
@@ -43,5 +43,5 @@
   "id": 1609350,
   "name": "Bangkok",
   "cod": 200,
-  "_last_updated_utc": "2026-12-21T03:20:04.116Z"
+  "_last_updated_utc": "2026-12-21T11:24:22.505Z"
 }

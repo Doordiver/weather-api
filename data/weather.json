@@ -13,35 +13,35 @@
   ],
   "base": "stations",
   "main": {
-    "temp": 29.35,
-    "feels_like": 31.47,
-    "temp_min": 28.94,
-    "temp_max": 29.4,
-    "pressure": 1014,
+    "temp": 26.37,
+    "feels_like": 26.37,
+    "temp_min": 24.39,
+    "temp_max": 27.74,
+    "pressure": 1013,
     "humidity": 59,
-    "sea_level": 1014,
+    "sea_level": 1013,
     "grnd_level": 1013
   },
   "visibility": 10000,
   "wind": {
-    "speed": 2.51,
-    "deg": 174,
-    "gust": 3.47
+    "speed": 1.79,
+    "deg": 70,
+    "gust": 1.79
   },
   "clouds": {
-    "all": 77
+    "all": 78
   },
-  "dt": 1798812741,
+  "dt": 1798840006,
   "sys": {
     "type": 2,
-    "id": 2100050,
+    "id": 2136590,
     "country": "TH",
-    "sunrise": 1798760471,
-    "sunset": 1798801250
+    "sunrise": 1798846893,
+    "sunset": 1798887683
   },
   "timezone": 25200,
   "id": 1609350,
   "name": "Bangkok",
   "cod": 200,
-  "_last_updated_utc": "2027-01-01T14:14:59.854Z"
+  "_last_updated_utc": "2027-01-01T21:53:57.673Z"
 }
